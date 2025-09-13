@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Choices
+comment1.params=board\ human\ ai
+comment1.target=boolean\ humanChoice(java.lang.String[][],\ java.lang.String,\ java.lang.String)
+comment2.params=board\ human\ ai
+comment2.target=void\ aiChoice(java.lang.String[][],\ java.lang.String,\ java.lang.String)
+comment3.params=b\ depth\ computerTurn\ human\ ai
+comment3.target=int\ minimax(java.lang.String[][],\ int,\ boolean,\ java.lang.String,\ java.lang.String)
+comment4.params=b
+comment4.target=java.lang.String\ checkWinner(java.lang.String[][])
+comment5.params=b
+comment5.target=int\ openSpots(java.lang.String[][])
+numComments=6
